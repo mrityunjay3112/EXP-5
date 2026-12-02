@@ -2,7 +2,7 @@
 
 | **Name:** | Mrityunjay.I| **Reg. No.:** |26013063 |
 |---|---|---|---|
-| **Date:** |02/12/26 | **Batch / Section:** | EE305-19EE305-26ODJ102|
+| **Date:** |02/12/26 | **Batch / Section:** |19EE305-26ODJ102|
 
 ---
 
